@@ -1,0 +1,28 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  background-color: white;
+}
+
+.container {
+  background-color: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  width: 280px;
+  border-radius: 12px;
+  margin: 100px auto auto auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+img {
+  height: 250px;
+  width: 250px;
+  border-radius: 8px;
+}
+
+p {
+  text-align: center;
+}
